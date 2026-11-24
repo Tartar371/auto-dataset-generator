@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-23",
-  "generated_at": "2026-11-23T07:13:11Z",
+  "date": "2026-11-24",
+  "generated_at": "2026-11-24T09:36:30Z",
   "status": "ok",
   "ok_collectors": [
     "coingecko",
@@ -14,7 +14,7 @@
   "payloads": {
     "coingecko": {
       "source": "coingecko",
-      "fetched_at": "2026-11-23T07:13:08Z",
+      "fetched_at": "2026-11-24T09:36:28Z",
       "count": 50,
       "items": [
         {
@@ -22,182 +22,182 @@
           "symbol": "BTC",
           "name": "Bitcoin",
           "rank": 1,
-          "price_usd": 61435,
-          "market_cap_usd": 1235831998288,
-          "volume_24h_usd": 28419571282,
-          "change_24h_pct": 4.04284,
-          "change_7d_pct": -4.5699,
+          "price_usd": 59963,
+          "market_cap_usd": 1206187134861,
+          "volume_24h_usd": 38594559624,
+          "change_24h_pct": -2.5605,
+          "change_7d_pct": -6.9504,
           "ath": 126080,
           "atl": 67.81,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "ethereum",
           "symbol": "ETH",
           "name": "Ethereum",
           "rank": 2,
-          "price_usd": 1724.08,
-          "market_cap_usd": 210760491674,
-          "volume_24h_usd": 8509159446,
-          "change_24h_pct": 3.86765,
-          "change_7d_pct": -4.8087,
+          "price_usd": 1685.29,
+          "market_cap_usd": 205995105936,
+          "volume_24h_usd": 15072775455,
+          "change_24h_pct": -2.34755,
+          "change_7d_pct": -7.6111,
           "ath": 4946.05,
           "atl": 0.432979,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "tether",
           "symbol": "USDT",
           "name": "Tether",
           "rank": 3,
-          "price_usd": 0.998769,
-          "market_cap_usd": 174623260438,
-          "volume_24h_usd": 40274226073,
-          "change_24h_pct": 0.03424,
-          "change_7d_pct": -0.0646,
+          "price_usd": 0.999122,
+          "market_cap_usd": 174687779903,
+          "volume_24h_usd": 60448085094,
+          "change_24h_pct": 0.01354,
+          "change_7d_pct": -0.0151,
           "ath": 1.32,
           "atl": 0.572521,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "binancecoin",
           "symbol": "BNB",
           "name": "BNB",
           "rank": 4,
-          "price_usd": 557.45,
-          "market_cap_usd": 73310571607,
-          "volume_24h_usd": 536810954,
-          "change_24h_pct": 3.47927,
-          "change_7d_pct": -5.4364,
+          "price_usd": 547.94,
+          "market_cap_usd": 72059358036,
+          "volume_24h_usd": 731242832,
+          "change_24h_pct": -1.79002,
+          "change_7d_pct": -7.2872,
           "ath": 1369.99,
           "atl": 0.0398177,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "usd-coin",
           "symbol": "USDC",
           "name": "USDC",
           "rank": 5,
-          "price_usd": 0.999373,
-          "market_cap_usd": 68388855141,
-          "volume_24h_usd": 9954888135,
-          "change_24h_pct": 0.01054,
-          "change_7d_pct": -0.0272,
+          "price_usd": 0.999564,
+          "market_cap_usd": 69082686577,
+          "volume_24h_usd": 16658884004,
+          "change_24h_pct": 0.00179,
+          "change_7d_pct": 0.0001,
           "ath": 1.043,
           "atl": 0.877647,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "ripple",
           "symbol": "XRP",
           "name": "XRP",
           "rank": 6,
-          "price_usd": 0.940025,
-          "market_cap_usd": 59707213774,
-          "volume_24h_usd": 1178214300,
-          "change_24h_pct": 2.89297,
-          "change_7d_pct": -1.249,
+          "price_usd": 0.935508,
+          "market_cap_usd": 59422404769,
+          "volume_24h_usd": 2418529214,
+          "change_24h_pct": -0.29588,
+          "change_7d_pct": -2.4349,
           "ath": 3.65,
           "atl": 0.00268621,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "solana",
           "symbol": "SOL",
           "name": "Solana",
           "rank": 7,
-          "price_usd": 72.11,
-          "market_cap_usd": 42691444909,
-          "volume_24h_usd": 1971139411,
-          "change_24h_pct": 4.45603,
-          "change_7d_pct": 1.2069,
+          "price_usd": 70.84,
+          "market_cap_usd": 41941435246,
+          "volume_24h_usd": 3689117733,
+          "change_24h_pct": -2.34833,
+          "change_7d_pct": -2.461,
           "ath": 293.31,
           "atl": 0.500801,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "tron",
           "symbol": "TRX",
           "name": "TRON",
           "rank": 8,
-          "price_usd": 0.304925,
-          "market_cap_usd": 28984133291,
-          "volume_24h_usd": 254712913,
-          "change_24h_pct": 0.53908,
-          "change_7d_pct": 0.6853,
+          "price_usd": 0.308489,
+          "market_cap_usd": 29321700359,
+          "volume_24h_usd": 428250510,
+          "change_24h_pct": 0.86734,
+          "change_7d_pct": 1.0118,
           "ath": 0.431288,
           "atl": 0.00180434,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "figure-heloc",
           "symbol": "FIGR_HELOC",
           "name": "Figure Heloc",
           "rank": 9,
-          "price_usd": 1.056,
-          "market_cap_usd": 28644056454,
-          "volume_24h_usd": 102522,
-          "change_24h_pct": -1.12764,
-          "change_7d_pct": -0.9111,
+          "price_usd": 1.042,
+          "market_cap_usd": 28284185750,
+          "volume_24h_usd": 14025861,
+          "change_24h_pct": null,
+          "change_7d_pct": 0.2887,
           "ath": 1.076,
           "atl": 0.155357,
-          "last_updated": "2026-11-22T14:15:40.000Z"
+          "last_updated": "2026-11-24T08:05:57.000Z"
         },
         {
           "id": "hyperliquid",
           "symbol": "HYPE",
           "name": "Hyperliquid",
           "rank": 10,
-          "price_usd": 62.93,
-          "market_cap_usd": 14958059979,
-          "volume_24h_usd": 712827911,
-          "change_24h_pct": 4.87043,
-          "change_7d_pct": -4.825,
+          "price_usd": 63.15,
+          "market_cap_usd": 15012743459,
+          "volume_24h_usd": 1234204918,
+          "change_24h_pct": -1.34535,
+          "change_7d_pct": -8.1837,
           "ath": 97.96,
           "atl": 3.81,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "zcash",
           "symbol": "ZEC",
           "name": "Zcash",
           "rank": 11,
-          "price_usd": 787.84,
-          "market_cap_usd": 13437618391,
-          "volume_24h_usd": 418858576,
-          "change_24h_pct": 0.85794,
-          "change_7d_pct": -10.5148,
+          "price_usd": 745.39,
+          "market_cap_usd": 12714454952,
+          "volume_24h_usd": 900016488,
+          "change_24h_pct": -7.11484,
+          "change_7d_pct": -18.5044,
           "ath": 3191.93,
           "atl": 16.08,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "monero",
           "symbol": "XMR",
           "name": "Monero",
           "rank": 12,
-          "price_usd": 497.42,
-          "market_cap_usd": 9368761430,
-          "volume_24h_usd": 99520644,
-          "change_24h_pct": 2.90778,
-          "change_7d_pct": 3.0398,
+          "price_usd": 497.33,
+          "market_cap_usd": 9375152042,
+          "volume_24h_usd": 141971825,
+          "change_24h_pct": -1.57122,
+          "change_7d_pct": -0.6058,
           "ath": 797.73,
           "atl": 0.216177,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "dogecoin",
           "symbol": "DOGE",
           "name": "Dogecoin",
           "rank": 13,
-          "price_usd": 0.055657,
-          "market_cap_usd": 8730306742,
-          "volume_24h_usd": 340153657,
-          "change_24h_pct": 2.94007,
-          "change_7d_pct": -5.0453,
+          "price_usd": 0.055766,
+          "market_cap_usd": 8747927893,
+          "volume_24h_usd": 631367253,
+          "change_24h_pct": 0.41325,
+          "change_7d_pct": -5.2397,
           "ath": 0.731578,
           "atl": 8.69e-05,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "leo-token",
@@ -205,167 +205,167 @@
           "name": "LEO Token",
           "rank": 14,
           "price_usd": 9.14,
-          "market_cap_usd": 8411787536,
-          "volume_24h_usd": 555734,
-          "change_24h_pct": 0.21694,
-          "change_7d_pct": 0.0328,
+          "market_cap_usd": 8411059244,
+          "volume_24h_usd": 749271,
+          "change_24h_pct": 0.01257,
+          "change_7d_pct": -1.6083,
           "ath": 10.61,
           "atl": 0.799859,
-          "last_updated": "2026-11-23T07:11:50.000Z"
-        },
-        {
-          "id": "whitebit",
-          "symbol": "WBT",
-          "name": "WhiteBIT Coin",
-          "rank": 15,
-          "price_usd": 58.87,
-          "market_cap_usd": 6983229789,
-          "volume_24h_usd": 146360579,
-          "change_24h_pct": 3.7776,
-          "change_7d_pct": -5.6505,
-          "ath": 87.91,
-          "atl": 3.06,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "chainlink",
           "symbol": "LINK",
           "name": "Chainlink",
-          "rank": 16,
-          "price_usd": 8.9,
-          "market_cap_usd": 6824029676,
-          "volume_24h_usd": 169820990,
-          "change_24h_pct": 4.28591,
-          "change_7d_pct": -2.4893,
+          "rank": 15,
+          "price_usd": 9.03,
+          "market_cap_usd": 6926932922,
+          "volume_24h_usd": 338529516,
+          "change_24h_pct": 1.08942,
+          "change_7d_pct": -1.2371,
           "ath": 52.7,
           "atl": 0.148183,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
+        },
+        {
+          "id": "whitebit",
+          "symbol": "WBT",
+          "name": "WhiteBIT Coin",
+          "rank": 16,
+          "price_usd": 56.84,
+          "market_cap_usd": 6731796013,
+          "volume_24h_usd": 225039796,
+          "change_24h_pct": -3.68627,
+          "change_7d_pct": -8.9124,
+          "ath": 87.91,
+          "atl": 3.06,
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "usds",
           "symbol": "USDS",
           "name": "USDS",
           "rank": 17,
-          "price_usd": 0.999954,
-          "market_cap_usd": 6468515015,
-          "volume_24h_usd": 73791924,
-          "change_24h_pct": -0.03703,
-          "change_7d_pct": 0.0036,
+          "price_usd": 1.0,
+          "market_cap_usd": 6357487903,
+          "volume_24h_usd": 253145178,
+          "change_24h_pct": -0.00746,
+          "change_7d_pct": 0.0242,
           "ath": 1.057,
           "atl": 0.948265,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "cardano",
           "symbol": "ADA",
           "name": "Cardano",
           "rank": 18,
-          "price_usd": 0.146305,
-          "market_cap_usd": 5498027892,
-          "volume_24h_usd": 187467096,
-          "change_24h_pct": 3.56745,
-          "change_7d_pct": -4.2954,
+          "price_usd": 0.146885,
+          "market_cap_usd": 5520498750,
+          "volume_24h_usd": 356032307,
+          "change_24h_pct": 0.28111,
+          "change_7d_pct": -3.9792,
           "ath": 3.09,
           "atl": 0.01925275,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "ethena-usde",
           "symbol": "USDE",
           "name": "Ethena USDe",
           "rank": 19,
-          "price_usd": 0.999296,
-          "market_cap_usd": 4852940165,
-          "volume_24h_usd": 20374841,
-          "change_24h_pct": 0.06478,
-          "change_7d_pct": -0.0338,
+          "price_usd": 0.999708,
+          "market_cap_usd": 4881515685,
+          "volume_24h_usd": 43467836,
+          "change_24h_pct": 0.0245,
+          "change_7d_pct": 0.0356,
           "ath": 1.034,
           "atl": 0.929486,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "stellar",
           "symbol": "XLM",
           "name": "Stellar",
           "rank": 20,
-          "price_usd": 0.12869,
-          "market_cap_usd": 4561476456,
-          "volume_24h_usd": 88044728,
-          "change_24h_pct": 1.33059,
-          "change_7d_pct": -7.3267,
+          "price_usd": 0.128389,
+          "market_cap_usd": 4553290737,
+          "volume_24h_usd": 145427241,
+          "change_24h_pct": 0.04226,
+          "change_7d_pct": -6.3653,
           "ath": 0.875563,
           "atl": 0.00047612,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "dai",
           "symbol": "DAI",
           "name": "Dai",
           "rank": 21,
-          "price_usd": 0.999954,
-          "market_cap_usd": 4349436983,
-          "volume_24h_usd": 103367087,
-          "change_24h_pct": -0.04522,
-          "change_7d_pct": -0.0092,
+          "price_usd": 1.0,
+          "market_cap_usd": 4338171953,
+          "volume_24h_usd": 35795671,
+          "change_24h_pct": -0.00283,
+          "change_7d_pct": 0.0199,
           "ath": 1.22,
           "atl": 0.88196,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "bitcoin-cash",
           "symbol": "BCH",
           "name": "Bitcoin Cash",
           "rank": 22,
-          "price_usd": 199.92,
-          "market_cap_usd": 4022482336,
-          "volume_24h_usd": 85221468,
-          "change_24h_pct": 2.55448,
-          "change_7d_pct": -3.8635,
+          "price_usd": 199.09,
+          "market_cap_usd": 4007118280,
+          "volume_24h_usd": 137673446,
+          "change_24h_pct": -0.26137,
+          "change_7d_pct": -4.2636,
           "ath": 3785.82,
           "atl": 76.93,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "near",
           "symbol": "NEAR",
           "name": "NEAR Protocol",
           "rank": 23,
-          "price_usd": 3.01,
-          "market_cap_usd": 3956130054,
-          "volume_24h_usd": 424098716,
-          "change_24h_pct": 5.27331,
-          "change_7d_pct": -4.8805,
+          "price_usd": 2.97,
+          "market_cap_usd": 3900088741,
+          "volume_24h_usd": 609824934,
+          "change_24h_pct": -0.62325,
+          "change_7d_pct": -8.3593,
           "ath": 20.44,
           "atl": 0.526762,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "litecoin",
           "symbol": "LTC",
           "name": "Litecoin",
           "rank": 24,
-          "price_usd": 40.59,
-          "market_cap_usd": 3160148937,
-          "volume_24h_usd": 166366402,
-          "change_24h_pct": 4.30975,
-          "change_7d_pct": -8.8545,
+          "price_usd": 41.38,
+          "market_cap_usd": 3222803909,
+          "volume_24h_usd": 255175031,
+          "change_24h_pct": 1.72379,
+          "change_7d_pct": -7.2213,
           "ath": 410.26,
           "atl": 1.15,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "canton-network",
           "symbol": "CC",
           "name": "Canton",
           "rank": 25,
-          "price_usd": 0.076382,
-          "market_cap_usd": 3063435503,
-          "volume_24h_usd": 7429358,
-          "change_24h_pct": 4.90919,
-          "change_7d_pct": -8.1323,
+          "price_usd": 0.077382,
+          "market_cap_usd": 3104395578,
+          "volume_24h_usd": 12898665,
+          "change_24h_pct": 1.5855,
+          "change_7d_pct": -5.247,
           "ath": 0.194152,
           "atl": 0.059024,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "avalanche-2",
@@ -373,111 +373,111 @@
           "name": "Avalanche",
           "rank": 26,
           "price_usd": 6.72,
-          "market_cap_usd": 3000158677,
-          "volume_24h_usd": 134086242,
-          "change_24h_pct": 3.3126,
-          "change_7d_pct": -6.0334,
+          "market_cap_usd": 3002054601,
+          "volume_24h_usd": 218666427,
+          "change_24h_pct": 0.09766,
+          "change_7d_pct": -6.534,
           "ath": 144.96,
           "atl": 2.8,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "tether-gold",
           "symbol": "XAUT",
           "name": "Tether Gold",
           "rank": 27,
-          "price_usd": 3616.26,
-          "market_cap_usd": 2925536949,
-          "volume_24h_usd": 158971702,
-          "change_24h_pct": 2.43108,
-          "change_7d_pct": -5.505,
+          "price_usd": 3610.58,
+          "market_cap_usd": 2921161599,
+          "volume_24h_usd": 168399907,
+          "change_24h_pct": 0.20094,
+          "change_7d_pct": -6.3608,
           "ath": 5504.62,
           "atl": 1447.84,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "uniswap",
           "symbol": "UNI",
           "name": "Uniswap",
           "rank": 28,
-          "price_usd": 4.77,
-          "market_cap_usd": 2898846197,
-          "volume_24h_usd": 195665395,
-          "change_24h_pct": 3.91391,
-          "change_7d_pct": -7.1824,
+          "price_usd": 4.78,
+          "market_cap_usd": 2902740307,
+          "volume_24h_usd": 377551497,
+          "change_24h_pct": 0.29276,
+          "change_7d_pct": -9.4964,
           "ath": 44.92,
           "atl": 1.03,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
-          "id": "the-open-network",
-          "symbol": "GRAM",
-          "name": "Gram (prev. Toncoin)",
+          "id": "usd1-wlfi",
+          "symbol": "USD1",
+          "name": "USD1",
           "rank": 29,
-          "price_usd": 0.99944,
-          "market_cap_usd": 2874080779,
-          "volume_24h_usd": 29920285,
-          "change_24h_pct": 6.51638,
-          "change_7d_pct": -5.9306,
-          "ath": 8.25,
-          "atl": 0.519364,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "price_usd": 0.999519,
+          "market_cap_usd": 2847699798,
+          "volume_24h_usd": 906940728,
+          "change_24h_pct": 0.00345,
+          "change_7d_pct": 0.0983,
+          "ath": 1.048,
+          "atl": 0.988762,
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "ripple-usd",
           "symbol": "RLUSD",
           "name": "Ripple USD",
           "rank": 30,
-          "price_usd": 1.0,
-          "market_cap_usd": 2869026088,
-          "volume_24h_usd": 201817905,
-          "change_24h_pct": -0.01558,
-          "change_7d_pct": -0.0106,
+          "price_usd": 0.999942,
+          "market_cap_usd": 2829072393,
+          "volume_24h_usd": 360752306,
+          "change_24h_pct": -0.00373,
+          "change_7d_pct": -0.0005,
           "ath": 1.073,
           "atl": 0.962292,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
-          "id": "usd1-wlfi",
-          "symbol": "USD1",
-          "name": "USD1",
+          "id": "the-open-network",
+          "symbol": "GRAM",
+          "name": "Gram (prev. Toncoin)",
           "rank": 31,
-          "price_usd": 0.999361,
-          "market_cap_usd": 2847186323,
-          "volume_24h_usd": 628429630,
-          "change_24h_pct": 0.00865,
-          "change_7d_pct": 0.0764,
-          "ath": 1.048,
-          "atl": 0.988762,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "price_usd": 0.977127,
+          "market_cap_usd": 2812631191,
+          "volume_24h_usd": 32585093,
+          "change_24h_pct": -1.65398,
+          "change_7d_pct": -5.1588,
+          "ath": 8.25,
+          "atl": 0.519364,
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "sui",
           "symbol": "SUI",
           "name": "Sui",
           "rank": 32,
-          "price_usd": 0.665773,
-          "market_cap_usd": 2755664514,
-          "volume_24h_usd": 205984431,
-          "change_24h_pct": 4.60236,
-          "change_7d_pct": -7.8088,
+          "price_usd": 0.661713,
+          "market_cap_usd": 2739003653,
+          "volume_24h_usd": 428087748,
+          "change_24h_pct": -1.28158,
+          "change_7d_pct": -8.2385,
           "ath": 5.35,
           "atl": 0.364846,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "global-dollar",
           "symbol": "USDG",
           "name": "Global Dollar",
           "rank": 33,
-          "price_usd": 0.999915,
-          "market_cap_usd": 2600083808,
-          "volume_24h_usd": 415751740,
-          "change_24h_pct": -0.02476,
-          "change_7d_pct": -0.0133,
+          "price_usd": 1.0,
+          "market_cap_usd": 2604301365,
+          "volume_24h_usd": 697098863,
+          "change_24h_pct": 0.00936,
+          "change_7d_pct": 0.0192,
           "ath": 1.65,
           "atl": 0.907561,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "ondo-us-dollar-yield",
@@ -485,69 +485,69 @@
           "name": "Ondo US Dollar Yield",
           "rank": 34,
           "price_usd": 1.15,
-          "market_cap_usd": 2370384439,
-          "volume_24h_usd": 2131416,
-          "change_24h_pct": -0.08047,
-          "change_7d_pct": 0.1001,
+          "market_cap_usd": 2366145021,
+          "volume_24h_usd": 6569332,
+          "change_24h_pct": 0.03397,
+          "change_7d_pct": 0.0072,
           "ath": 1.26,
           "atl": 0.934184,
-          "last_updated": "2026-11-23T07:11:50.000Z"
-        },
-        {
-          "id": "rain",
-          "symbol": "RAIN",
-          "name": "Rain",
-          "rank": 35,
-          "price_usd": 0.00326515,
-          "market_cap_usd": 2332653520,
-          "volume_24h_usd": 11063547,
-          "change_24h_pct": 0.50141,
-          "change_7d_pct": -11.1884,
-          "ath": 0.01946402,
-          "atl": 0.00222126,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "paypal-usd",
           "symbol": "PYUSD",
           "name": "PayPal USD",
-          "rank": 36,
-          "price_usd": 0.999486,
-          "market_cap_usd": 2322910410,
-          "volume_24h_usd": 25155779,
-          "change_24h_pct": -0.07863,
-          "change_7d_pct": -0.0438,
+          "rank": 35,
+          "price_usd": 1.0,
+          "market_cap_usd": 2306366917,
+          "volume_24h_usd": 77761207,
+          "change_24h_pct": 0.00983,
+          "change_7d_pct": 0.0115,
           "ath": 1.021,
           "atl": 0.959426,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "hedera-hashgraph",
           "symbol": "HBAR",
           "name": "Hedera",
-          "rank": 37,
-          "price_usd": 0.052231,
-          "market_cap_usd": 2315275836,
-          "volume_24h_usd": 29407672,
-          "change_24h_pct": 3.45575,
-          "change_7d_pct": -10.8123,
+          "rank": 36,
+          "price_usd": 0.051751,
+          "market_cap_usd": 2294804992,
+          "volume_24h_usd": 65129267,
+          "change_24h_pct": -0.72973,
+          "change_7d_pct": -8.7111,
           "ath": 0.569229,
           "atl": 0.00986111,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "bittensor",
           "symbol": "TAO",
           "name": "Bittensor",
-          "rank": 38,
-          "price_usd": 191.86,
-          "market_cap_usd": 2251101659,
-          "volume_24h_usd": 65435790,
-          "change_24h_pct": 3.53624,
-          "change_7d_pct": 0.3727,
+          "rank": 37,
+          "price_usd": 186.63,
+          "market_cap_usd": 2190135092,
+          "volume_24h_usd": 116566251,
+          "change_24h_pct": -2.86663,
+          "change_7d_pct": -2.3306,
           "ath": 757.6,
           "atl": 30.83,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
+        },
+        {
+          "id": "quant-network",
+          "symbol": "QNT",
+          "name": "Quant",
+          "rank": 38,
+          "price_usd": 150.21,
+          "market_cap_usd": 2187767610,
+          "volume_24h_usd": 81007493,
+          "change_24h_pct": -0.85227,
+          "change_7d_pct": -1.8474,
+          "ath": 427.42,
+          "atl": 0.215773,
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "shiba-inu",
@@ -555,55 +555,55 @@
           "name": "Shiba Inu",
           "rank": 39,
           "price_usd": 3.62e-06,
-          "market_cap_usd": 2133602869,
-          "volume_24h_usd": 34887707,
-          "change_24h_pct": 1.20311,
-          "change_7d_pct": -6.3395,
+          "market_cap_usd": 2131920543,
+          "volume_24h_usd": 54262754,
+          "change_24h_pct": -0.21801,
+          "change_7d_pct": -5.7634,
           "ath": 8.616e-05,
           "atl": 5.6366e-11,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
+        },
+        {
+          "id": "rain",
+          "symbol": "RAIN",
+          "name": "Rain",
+          "rank": 40,
+          "price_usd": 0.00293492,
+          "market_cap_usd": 2105609633,
+          "volume_24h_usd": 8515597,
+          "change_24h_pct": -8.85811,
+          "change_7d_pct": -45.6854,
+          "ath": 0.01946402,
+          "atl": 0.00222126,
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "crypto-com-chain",
           "symbol": "CRO",
           "name": "Cronos",
-          "rank": 40,
-          "price_usd": 0.04097485,
-          "market_cap_usd": 2128969806,
-          "volume_24h_usd": 4297669,
-          "change_24h_pct": 1.54869,
-          "change_7d_pct": -3.3949,
+          "rank": 41,
+          "price_usd": 0.04018666,
+          "market_cap_usd": 2088455400,
+          "volume_24h_usd": 5655293,
+          "change_24h_pct": -1.49241,
+          "change_7d_pct": -8.9058,
           "ath": 0.891544,
           "atl": 0.0121196,
-          "last_updated": "2026-11-23T07:11:50.000Z"
-        },
-        {
-          "id": "quant-network",
-          "symbol": "QNT",
-          "name": "Quant",
-          "rank": 41,
-          "price_usd": 145.68,
-          "market_cap_usd": 2120606498,
-          "volume_24h_usd": 39671518,
-          "change_24h_pct": 5.74477,
-          "change_7d_pct": -5.5285,
-          "ath": 427.42,
-          "atl": 0.215773,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "spiko-amundi-overnight-swap-fund-eur",
           "symbol": "EURSAFO",
           "name": "Spiko Amundi Overnight Swap Fund (EUR)",
           "rank": 42,
-          "price_usd": 1.12,
-          "market_cap_usd": 2057957630,
+          "price_usd": 1.11,
+          "market_cap_usd": 2053664183,
           "volume_24h_usd": 0.0,
-          "change_24h_pct": 0.30684,
-          "change_7d_pct": -0.1374,
+          "change_24h_pct": -0.56886,
+          "change_7d_pct": -0.7381,
           "ath": 1.18,
           "atl": 1.11,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "hashnote-usyc",
@@ -611,83 +611,83 @@
           "name": "Circle USYC",
           "rank": 43,
           "price_usd": 1.14,
-          "market_cap_usd": 2016987416,
+          "market_cap_usd": 2017006227,
           "volume_24h_usd": 0.0,
-          "change_24h_pct": 0.0,
+          "change_24h_pct": -0.00012,
           "change_7d_pct": 0.0698,
           "ath": 1.14,
           "atl": 1.026,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "memecore",
           "symbol": "M",
           "name": "MemeCore",
           "rank": 44,
-          "price_usd": 0.762812,
-          "market_cap_usd": 1755168981,
-          "volume_24h_usd": 572475,
-          "change_24h_pct": 0.04367,
-          "change_7d_pct": -6.5014,
+          "price_usd": 0.775004,
+          "market_cap_usd": 1783813528,
+          "volume_24h_usd": 1748836,
+          "change_24h_pct": 2.14686,
+          "change_7d_pct": -14.8865,
           "ath": 5.64,
           "atl": 0.04746135,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "okb",
           "symbol": "OKB",
           "name": "OKB",
           "rank": 45,
-          "price_usd": 82.95,
-          "market_cap_usd": 1741994022,
-          "volume_24h_usd": 15814532,
-          "change_24h_pct": 5.34686,
-          "change_7d_pct": -3.0043,
+          "price_usd": 82.26,
+          "market_cap_usd": 1727828856,
+          "volume_24h_usd": 23479537,
+          "change_24h_pct": -0.76277,
+          "change_7d_pct": -5.2829,
           "ath": 228.74,
           "atl": 0.580608,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "falcon-finance",
           "symbol": "USDF",
           "name": "Falcon USD",
           "rank": 46,
-          "price_usd": 0.995049,
-          "market_cap_usd": 1710275046,
-          "volume_24h_usd": 736625,
-          "change_24h_pct": -0.05182,
-          "change_7d_pct": -0.0751,
+          "price_usd": 0.994759,
+          "market_cap_usd": 1709783430,
+          "volume_24h_usd": 944701,
+          "change_24h_pct": 0.03938,
+          "change_7d_pct": -0.044,
           "ath": 1.075,
           "atl": 0.943422,
-          "last_updated": "2026-11-23T07:11:50.000Z"
-        },
-        {
-          "id": "united-stables",
-          "symbol": "U",
-          "name": "United Stables",
-          "rank": 47,
-          "price_usd": 1.0,
-          "market_cap_usd": 1643199018,
-          "volume_24h_usd": 268655687,
-          "change_24h_pct": -0.00386,
-          "change_7d_pct": 0.0449,
-          "ath": 1.008,
-          "atl": 0.968158,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "pax-gold",
           "symbol": "PAXG",
           "name": "PAX Gold",
-          "rank": 48,
-          "price_usd": 3616.64,
-          "market_cap_usd": 1617903336,
-          "volume_24h_usd": 112212039,
-          "change_24h_pct": 2.40622,
-          "change_7d_pct": -5.5706,
+          "rank": 47,
+          "price_usd": 3612.69,
+          "market_cap_usd": 1615974861,
+          "volume_24h_usd": 150546054,
+          "change_24h_pct": 0.25008,
+          "change_7d_pct": -6.35,
           "ath": 5619.09,
           "atl": 1399.64,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
+        },
+        {
+          "id": "united-stables",
+          "symbol": "U",
+          "name": "United Stables",
+          "rank": 48,
+          "price_usd": 1.0,
+          "market_cap_usd": 1597259565,
+          "volume_24h_usd": 402457668,
+          "change_24h_pct": -0.00626,
+          "change_7d_pct": 0.0565,
+          "ath": 1.008,
+          "atl": 0.968158,
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
           "id": "blackrock-usd-institutional-digital-liquidity-fund",
@@ -695,35 +695,40 @@
           "name": "BlackRock USD Institutional Digital Liquidity Fund",
           "rank": 49,
           "price_usd": 1.0,
-          "market_cap_usd": 1553476586,
+          "market_cap_usd": 1549415020,
           "volume_24h_usd": 0.0,
           "change_24h_pct": 0.0,
           "change_7d_pct": 0.0,
           "ath": 1.0,
           "atl": 1.0,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "last_updated": "2026-11-24T09:35:56.000Z"
         },
         {
-          "id": "aave",
-          "symbol": "AAVE",
-          "name": "Aave",
+          "id": "usdd",
+          "symbol": "USDD",
+          "name": "USDD",
           "rank": 50,
-          "price_usd": 98.26,
-          "market_cap_usd": 1517282297,
-          "volume_24h_usd": 160410482,
-          "change_24h_pct": 2.99108,
-          "change_7d_pct": -9.9267,
-          "ath": 661.69,
-          "atl": 26.02,
-          "last_updated": "2026-11-23T07:11:50.000Z"
+          "price_usd": 0.99797,
+          "market_cap_usd": 1489010678,
+          "volume_24h_usd": 3038392,
+          "change_24h_pct": -0.00681,
+          "change_7d_pct": 0.1325,
+          "ath": 1.24,
+          "atl": 0.928067,
+          "last_updated": "2026-11-24T09:35:56.000Z"
         }
       ]
     },
     "fear_greed": {
       "source": "alternative_me_fng",
-      "fetched_at": "2026-11-23T07:13:08Z",
+      "fetched_at": "2026-11-24T09:36:28Z",
       "count": 7,
       "items": [
+        {
+          "value": 11,
+          "classification": "Extreme Fear",
+          "timestamp": "1795478400"
+        },
         {
           "value": 11,
           "classification": "Extreme Fear",
@@ -753,468 +758,484 @@
           "value": 11,
           "classification": "Extreme Fear",
           "timestamp": "1794960000"
-        },
-        {
-          "value": 12,
-          "classification": "Extreme Fear",
-          "timestamp": "1794873600"
         }
       ]
     },
     "fx": {
       "source": "frankfurter_ecb",
-      "fetched_at": "2026-11-23T07:13:08Z",
+      "fetched_at": "2026-11-24T09:36:28Z",
       "base": "USD",
-      "date": "2026-11-20",
+      "date": "2026-11-23",
       "rates": {
-        "CHF": 0.83922,
-        "EUR": 0.90992,
-        "GBP": 0.76192,
-        "ILS": 3.3428,
-        "JPY": 158.64
+        "CHF": 0.83975,
+        "EUR": 0.91416,
+        "GBP": 0.76491,
+        "ILS": 3.3498,
+        "JPY": 159.07
       }
     },
     "defillama": {
       "source": "defillama_chains",
-      "fetched_at": "2026-11-23T07:13:08Z",
+      "fetched_at": "2026-11-24T09:36:29Z",
       "count": 25,
       "items": [
         {
           "name": "Ethereum",
-          "tvl_usd": 36602339956.892006,
+          "tvl_usd": 36110721696.80355,
           "token_symbol": "ETH",
           "gecko_id": "ethereum"
         },
         {
           "name": "Base",
-          "tvl_usd": 5144286682.865913,
+          "tvl_usd": 5057130893.300916,
           "token_symbol": null,
           "gecko_id": null
         },
         {
           "name": "Solana",
-          "tvl_usd": 4669471449.03098,
+          "tvl_usd": 4645542425.656283,
           "token_symbol": "SOL",
           "gecko_id": "solana"
         },
         {
           "name": "Tron",
-          "tvl_usd": 4450410241.507154,
+          "tvl_usd": 4454572193.656959,
           "token_symbol": "TRX",
           "gecko_id": "tron"
         },
         {
           "name": "BSC",
-          "tvl_usd": 4314586720.817155,
+          "tvl_usd": 4285089124.016614,
           "token_symbol": "BNB",
           "gecko_id": "binancecoin"
         },
         {
           "name": "Bitcoin",
-          "tvl_usd": 3062860363.877227,
+          "tvl_usd": 3011785542.9662595,
           "token_symbol": "BTC",
           "gecko_id": "bitcoin"
         },
         {
           "name": "Hyperliquid L1",
-          "tvl_usd": 2206545174.820096,
+          "tvl_usd": 2225412455.1958337,
           "token_symbol": "HYPE",
           "gecko_id": "hyperliquid"
         },
         {
           "name": "Arbitrum",
-          "tvl_usd": 1254096814.5816143,
+          "tvl_usd": 1243721926.0935512,
           "token_symbol": "ARB",
           "gecko_id": "arbitrum"
         },
         {
           "name": "Robinhood Chain",
-          "tvl_usd": 955219664.6799335,
+          "tvl_usd": 977960133.6436338,
           "token_symbol": null,
           "gecko_id": null
         },
         {
           "name": "Monad",
-          "tvl_usd": 790786228.8966771,
+          "tvl_usd": 775443510.7499045,
           "token_symbol": "MON",
           "gecko_id": "monad"
         },
         {
           "name": "Polygon",
-          "tvl_usd": 623219993.0378731,
+          "tvl_usd": 632069995.0656838,
           "token_symbol": "POL",
           "gecko_id": "polygon-ecosystem-token"
         },
         {
           "name": "Arc",
-          "tvl_usd": 613349875.6702173,
-          "token_symbol": null,
-          "gecko_id": null
-        },
-        {
-          "name": "Ink",
-          "tvl_usd": 553636009.1065443,
+          "tvl_usd": 601937750.2139385,
           "token_symbol": null,
           "gecko_id": null
         },
         {
           "name": "Avalanche",
-          "tvl_usd": 534599429.4619636,
+          "tvl_usd": 539777480.7984335,
           "token_symbol": "AVAX",
           "gecko_id": "avalanche-2"
         },
         {
+          "name": "Ink",
+          "tvl_usd": 461012087.9361815,
+          "token_symbol": null,
+          "gecko_id": null
+        },
+        {
           "name": "Anubis",
-          "tvl_usd": 396498708.13831687,
+          "tvl_usd": 397856068.94110256,
           "token_symbol": null,
           "gecko_id": null
         },
         {
           "name": "Plasma",
-          "tvl_usd": 380717960.72129834,
+          "tvl_usd": 386838417.3331499,
           "token_symbol": "XPL",
           "gecko_id": "plasma"
         },
         {
           "name": "OP Mainnet",
-          "tvl_usd": 375868138.07766736,
+          "tvl_usd": 374873710.69990546,
           "token_symbol": "OP",
           "gecko_id": "optimism"
         },
         {
           "name": "Sui",
-          "tvl_usd": 342378994.61312634,
+          "tvl_usd": 343701265.1429611,
           "token_symbol": "SUI",
           "gecko_id": "sui"
         },
         {
           "name": "X Layer",
-          "tvl_usd": 201971456.19229755,
+          "tvl_usd": 199761822.8690287,
           "token_symbol": null,
           "gecko_id": "okb"
         },
         {
           "name": "Stellar",
-          "tvl_usd": 187955980.33548778,
+          "tvl_usd": 187548066.45002094,
           "token_symbol": "XLM",
           "gecko_id": "stellar"
         },
         {
-          "name": "Provenance",
-          "tvl_usd": 144824547.1485328,
-          "token_symbol": "HASH",
-          "gecko_id": "hash-2"
-        },
-        {
           "name": "Near",
-          "tvl_usd": 138497256.63393945,
+          "tvl_usd": 138578459.00721887,
           "token_symbol": "NEAR",
           "gecko_id": "near"
         },
         {
           "name": "Flare",
-          "tvl_usd": 129256686.35457323,
+          "tvl_usd": 131038472.07407379,
           "token_symbol": "FLR",
           "gecko_id": "flare-networks"
         },
         {
-          "name": "Pharos",
-          "tvl_usd": 105032224.36378102,
-          "token_symbol": "PROS",
-          "gecko_id": "pharos-network"
+          "name": "Provenance",
+          "tvl_usd": 129012949.71020813,
+          "token_symbol": "HASH",
+          "gecko_id": "hash-2"
         },
         {
           "name": "Stable",
-          "tvl_usd": 99164079.93206687,
+          "tvl_usd": 115863230.69416693,
           "token_symbol": "STABLE",
           "gecko_id": "stable-2"
+        },
+        {
+          "name": "Pharos",
+          "tvl_usd": 104273941.43503252,
+          "token_symbol": "PROS",
+          "gecko_id": "pharos-network"
         }
       ]
     },
     "hackernews": {
       "source": "hackernews",
-      "fetched_at": "2026-11-23T07:13:10Z",
+      "fetched_at": "2026-11-24T09:36:30Z",
       "count": 12,
       "items": [
         {
-          "id": 50606192,
-          "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-          "url": "https://spelunkr.tv",
-          "score": 396,
-          "by": "SockThief",
-          "descendants": 56,
-          "time": 1795396431
+          "id": 50624497,
+          "title": "2035 Came Early",
+          "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+          "score": 160,
+          "by": "setheron",
+          "descendants": 25,
+          "time": 1795501833
         },
         {
-          "id": 50607261,
-          "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-          "url": "https://github.com/AFK-surf/xnulinux",
-          "score": 161,
-          "by": "mmastrac",
-          "descendants": 70,
-          "time": 1795405764
+          "id": 50614249,
+          "title": "Ladybird is now in alpha",
+          "url": "https://ladybird.org/posts/alpha/",
+          "score": 1918,
+          "by": "janvdberg",
+          "descendants": 446,
+          "time": 1795450392
         },
         {
-          "id": 50598441,
-          "title": "Masullo on the Riemann Hypothesis",
-          "url": "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/",
-          "score": 179,
-          "by": "xiaoyu2006",
-          "descendants": 94,
-          "time": 1795345196
+          "id": 50620349,
+          "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+          "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
+          "score": 459,
+          "by": "shaunpud",
+          "descendants": 243,
+          "time": 1795473149
         },
         {
-          "id": 50603845,
-          "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-          "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-          "score": 417,
-          "by": "Retell15",
-          "descendants": 172,
-          "time": 1795381276
+          "id": 50624061,
+          "title": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years",
+          "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
+          "score": 70,
+          "by": "zdw",
+          "descendants": 26,
+          "time": 1795497322
         },
         {
-          "id": 50607627,
-          "title": "A Partial Evaluator for C",
-          "url": "https://phoenix.labri.fr/software/tempo/",
-          "score": 28,
-          "by": "measurablefunc",
-          "descendants": 1,
-          "time": 1795409508
+          "id": 50611576,
+          "title": "Nvidia Reinstates Jensen Huang as CEO",
+          "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+          "score": 2546,
+          "by": "jaz",
+          "descendants": 3461,
+          "time": 1795442418
         },
         {
-          "id": 50608390,
-          "title": "CollectWise (YC F24) Is Hiring",
-          "url": "https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager",
-          "score": 1,
-          "by": "OBrien_1107",
-          "descendants": null,
-          "time": 1795417268
+          "id": 50623515,
+          "title": "Drone Maps of Salvage Yards",
+          "url": "https://salvageyarddrone.wordpress.com/",
+          "score": 80,
+          "by": "uptrails",
+          "descendants": 29,
+          "time": 1795492828
         },
         {
-          "id": 50602843,
-          "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-          "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-          "score": 446,
-          "by": "gaws",
-          "descendants": 228,
-          "time": 1795374634
+          "id": 50604710,
+          "title": "Modernizing iperf/iperf3 and introducing fireperf",
+          "url": "https://blog.daniel-baumann.ch/posts/20261122-1.html",
+          "score": 97,
+          "by": "edward",
+          "descendants": 8,
+          "time": 1795387071
         },
         {
-          "id": 50547698,
-          "title": "Cathedral floor emerges in Sudan, revealing one of the biggest medieval churches",
-          "url": "https://apnews.com/article/sudan-antiquities-nubia-cathedral-1b16f67da881ee5592de4481ee55c527",
-          "score": 195,
-          "by": "graemep",
-          "descendants": 47,
-          "time": 1795016609
+          "id": 50592307,
+          "title": "Arctic: A Practical Lock-Free Adaptive Radix Tree",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/ni",
+          "score": 30,
+          "by": "grep_it",
+          "descendants": 0,
+          "time": 1795286985
         },
         {
-          "id": 50604988,
-          "title": "GL.iNet Security Notice 2026-11-20",
-          "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
-          "score": 164,
-          "by": "gregsadetsky",
-          "descendants": 77,
-          "time": 1795388797
+          "id": 50593006,
+          "title": "Ride the SQL curve from basics to mastery",
+          "url": "https://sqlride.com/",
+          "score": 30,
+          "by": "michaelsbradley",
+          "descendants": 7,
+          "time": 1795290996
         },
         {
-          "id": 50603589,
-          "title": "A miniature San Francisco with live buses, planes and boats",
-          "url": "https://smallsf.com/",
-          "score": 235,
-          "by": "dutilh",
-          "descendants": 88,
-          "time": 1795379603
+          "id": 50607512,
+          "title": "Lowering Perplexity Without Scaling",
+          "url": "https://micjm.com/blog/lowering-perplexity-without-scaling/",
+          "score": 46,
+          "by": "qlte",
+          "descendants": 13,
+          "time": 1795408430
         },
         {
-          "id": 50569505,
-          "title": "LittleBit: Ultra Low-Bit Quantization via Latent Factorization (2025)",
-          "url": "https://arxiv.org/abs/2506.13771",
-          "score": 32,
-          "by": "kakadu",
-          "descendants": 5,
-          "time": 1795142448
+          "id": 50622774,
+          "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+          "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
+          "score": 339,
+          "by": "DeepLogin",
+          "descendants": 100,
+          "time": 1795487222
         },
         {
-          "id": 50606499,
-          "title": "Treemap of the Riemann Hypothesis Lean Proof",
-          "url": "https://pengowray.github.io/riemann-zeta-proof-visualizer/",
-          "score": 45,
-          "by": "pengowray",
-          "descendants": 10,
-          "time": 1795398623
+          "id": 50619103,
+          "title": "GPUI is getting its own repository",
+          "url": "https://github.com/zed-industries/gpui",
+          "score": 252,
+          "by": "EvilGoose",
+          "descendants": 99,
+          "time": 1795467174
         }
       ]
     },
     "arxiv": {
       "source": "arxiv",
-      "fetched_at": "2026-11-23T07:13:11Z",
+      "fetched_at": "2026-11-24T09:36:30Z",
       "count": 12,
       "items": [
         {
-          "id": "http://arxiv.org/abs/2611.27983v1",
-          "title": "Optimal Linear Regression Without a Variance",
-          "published": "2026-11-20T18:58:45Z",
+          "id": "http://arxiv.org/abs/2611.31240v1",
+          "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action",
+          "published": "2026-11-23T18:59:52Z",
           "authors": [
-            "Artin Tajdini",
-            "Jasper C. H. Lee",
-            "Jonathan Scarlett",
-            "Kevin Jamieson"
+            "Seongchan Kim",
+            "Soowon Son",
+            "Sangoh Kim",
+            "Hyunah Ko",
+            "Eunbeen Hong",
+            "Hyunkoo Lee",
+            "Sanghyun Lee",
+            "WonJun Moon",
+            "Kihong Kim",
+            "Dongyeon Son",
+            "Woongchan Nam",
+            "Seungryong Kim"
           ],
-          "summary": "We study high-probability linear regression in the infinite variance regime, wherecthe regression noise has only a finite conditional $α$-moment $ν$ for some unknown $α\\in(1,2)$, and the covariates may only have finite moments up to a given order (e.g., 4th moment). We give a black-box reduction that converts finite-variance regression procedures into weak-moment procedures. The reduction is based on empirical residual pruning and is agnostic to the moment exponent, the noise scale, the covarian"
+          "summary": "Reasoning vision-language-action (VLA) models for autonomous driving use chain-of-thought (CoT) reasoning to guide action generation, but incur substantial memory and computational costs. We study structured pruning for these models, focusing on preserving both scene understanding and trajectory prediction. Our analysis of Taylor importance in Alpamayo-1.5-10B shows that reasoning and trajectory objectives assign different importance to the same vision-language model (VLM) structures. In the act"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27978v1",
-          "title": "A Methodologically Rigorous Benchmark of Linear Regression,RNN, and LSTM for S&P 500 Forecasting:Identifying Sources of Performance Inflation in Financial DeepLearning",
-          "published": "2026-11-20T18:57:15Z",
+          "id": "http://arxiv.org/abs/2611.31237v1",
+          "title": "Let Vision-Language Models Generate Images through Their Representations",
+          "published": "2026-11-23T18:59:32Z",
           "authors": [
-            "Hari Sitaula",
-            "Joseph Opitz"
+            "JB Kim",
+            "Byungwoo Jeon",
+            "Kyungmin Lee",
+            "Hyeonmo Kang",
+            "Cheonbok Park",
+            "Shinyoung Joo",
+            "Jinwoo Shin",
+            "Jeonghoon Kim"
           ],
-          "summary": "This study examines one-day-ahead forecasting of the S&P 500 closing level using a 2006-2025 dataset that includes fundamental price data, macroeconomic indicators, and engineered technical features. We benchmark three model families, namely linear regression, vanilla recurrent neural networks (RNN), and long short-term memory networks (LSTM), within a unified preprocessing and chronological evaluation pipeline. A central contribution of this work is a methodological audit of common practices in"
+          "summary": "Recent unified multimodal models aim to combine visual understanding and generation within a single model, yet effectively integrating the two capabilities remains challenging. Leveraging pretrained vision-language models offers a way to build on already learned multimodal knowledge, but making this knowledge effectively accessible to visual generation remains nontrivial. We find that a central challenge lies in the heterogeneous visual representations used for understanding and generation. To a"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27970v1",
-          "title": "On the Complete Feature Set for ADHD Classification in Children and Adolescents Based on EEG Signals",
-          "published": "2026-11-20T18:51:08Z",
+          "id": "http://arxiv.org/abs/2611.31233v1",
+          "title": "TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming",
+          "published": "2026-11-23T18:59:13Z",
           "authors": [
-            "Javier Sanchis",
-            "Álvaro Navarro",
-            "Jorge García-Carrasco",
-            "Tahar Kechadi",
-            "Juan Trujillo"
+            "Hani Alomari",
+            "Md Atabuzzaman",
+            "Chris Thomas"
           ],
-          "summary": "Attention-deficit/hyperactivity disorder is a neurodevelopmental condition that can affect attention, activity and impulse control. Electroencephalography (EEG) records brain activity as children and adolescents perform cognitive tasks. However, comparing features derived from these recordings requires consistent signal preparation, shared analysis windows and documented quality decisions. We curated 669 existing BALLADEER recordings from 156 participants across five task conditions so that rese"
+          "summary": "CLIP-style dual encoders map images and text through two separate towers into a shared embedding space, where the two modalities occupy distinct regions separated by a modality gap. Retrieval fails when wrong matches, or hard negatives, outrank the correct one, and the gap is the usual suspect. Yet removing it post hoc degrades retrieval on every CLIP checkpoint we test. We introduce a paired statistic that identifies directions where the two towers agree more on hard negatives than on matched p"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27963v1",
-          "title": "Non-penetrating World Models",
-          "published": "2026-11-20T18:44:57Z",
+          "id": "http://arxiv.org/abs/2611.31228v1",
+          "title": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ",
+          "published": "2026-11-23T18:58:52Z",
           "authors": [
-            "Yuhang Dai",
-            "Yinwei Wu",
-            "Ziyue Lin",
-            "Han Ji",
-            "Xingyi Yang"
+            "Daniel Theron"
           ],
-          "summary": "We study a new problem of preventing object penetration in interactive video world models. To understand how existing models handle this, we introduce NoPeBench, a benchmark that evaluates how world models respond to physical obstacles. Our evaluation reveals that none of the open-source models can reliably prevent such failures. Surprisingly, however, these models already encode the information needed to predict such violations. We find that the hidden states of diffusion transformers (DiTs) ca"
+          "summary": "Prompting language models to verbalize stepwise numerical confidence during generation is an increasingly popular approach for triggering backtracking and error correction in agentic reasoning. This strategy presupposes two capabilities: (1) in-situ monitoring fidelity (does confidence drop when an error occurs?) and (2) downstream steering control (does an uncertainty token causally steer the model to repair its error?). We evaluated four open-weights models (Qwen2.5-7B, Llama-3.1-8B, Mistral-7"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27962v1",
-          "title": "Model Carving: Training Transformers That Optimize Their Own Topology",
-          "published": "2026-11-20T18:41:39Z",
+          "id": "http://arxiv.org/abs/2611.31227v1",
+          "title": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling",
+          "published": "2026-11-23T18:58:32Z",
           "authors": [
-            "Kaden Zheng",
-            "Pratyusha Sharma"
+            "Abhishek Sharma",
+            "Aleksej Zelezniak"
           ],
-          "summary": "Machine learning has largely kept separate the choice of architecture and the process of training. A classic Transformer, for instance, trains a fixed set of attention and MLP sublayers at every layer, in the same order, and optimizes the weights within. This uniformity is a convention rather than a principled design choice, and it is likely suboptimal: the best architecture for a given task may be smaller, more efficient, and far from uniform. We believe that, ideally, training itself should sh"
+          "summary": "Understanding how genetic perturbations affect cellular behaviour is essential for studying gene function and regulatory mechanisms. Large-scale CRISPR screens measure these effects across thousands of genes, but cover relatively few cellular contexts. Predicting perturbation responses in unseen cell types and identifying perturbed genes from their transcriptional effects therefore remain challenging. Here, we show that both tasks can be addressed through a common linear decomposition of transcr"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27959v1",
-          "title": "Ranking-Preserving Coreset Selection for Efficient Evolutionary Hyperparameter Optimization",
-          "published": "2026-11-20T18:35:28Z",
+          "id": "http://arxiv.org/abs/2611.31225v1",
+          "title": "Self-Supervised Dataset Distillation via Mutual Information Maximization",
+          "published": "2026-11-23T18:58:27Z",
           "authors": [
-            "Mamoona Tasadduq",
-            "Maryam Bashir"
+            "Mohammad Hossein Moslemi",
+            "Mahdi Beitollahi",
+            "Zhimin Mei",
+            "Jiale Cai",
+            "Bissan Ghaddar",
+            "Boyu Wang"
           ],
-          "summary": "Hyperparameter optimization (HPO) is essential for high predictive performance, but its computational cost becomes prohibitive when candidate configurations require repeated training on large datasets. This paper proposes a ranking-preserving coreset (RPC) selection framework for accelerating evolutionary HPO. The method constructs a compact coreset that preserves the relative ranking of hyperparameter configurations observed on the full training data. Coreset selection is formulated as an evolu"
+          "summary": "Dataset distillation (DD) aims to compress a large dataset into a small synthetic one that remains effective for training neural networks. Despite its success in supervised learning, DD remains underexplored in self-supervised learning (SSL), where distilled data must preserve the information needed to learn representations that remain consistent across augmentations. To bridge this gap, we introduce Mutual Information Prototype Alignment (MIPA), an efficient SSL dataset distillation approach th"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27951v1",
-          "title": "Topology Hub Optimal Transport: Eliminating Long Context Dilution at Flash Speed",
-          "published": "2026-11-20T18:23:42Z",
+          "id": "http://arxiv.org/abs/2611.31223v1",
+          "title": "Agentic AI for Intent Management and Control in Autonomous Communication Networks",
+          "published": "2026-11-23T18:57:32Z",
           "authors": [
-            "Dylan Forde"
+            "Burak Demirel",
+            "Yu Wang",
+            "Pablo Soldati"
           ],
-          "summary": "Long-context models use sparse or structured attention to avoid quadratic cost, yet retrieving a small set of relevant facts embedded among hundreds of thousands of distractors degrades as normalization mass disperses with length. Hub-and-spoke optimal transport (OT) replaces the dense $L \\times L$ matrix with a linear-size graph over local windows and $K$ shared hubs balanced by Sinkhorn scaling. Building on block-wise tail refinement and fixed-support transport topology (arXiv:2605.08123, arXi"
+          "summary": "Artificial intelligence (AI)-driven automation will help future mobile networks translate high-level network intents into concrete network optimization or control actions. However, existing approaches often focus on intent management and orchestration, leaving the adaptation of underlying network optimization and control functions largely unaddressed. This article proposes a triadic agentic AI framework that co-designs intent management and intent fulfillment through three agents: an interpreter"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27946v1",
-          "title": "The Optimal Sample Complexity of Agnostic PAC Learning for Partial Concept Classes",
-          "published": "2026-11-20T18:18:09Z",
+          "id": "http://arxiv.org/abs/2611.31222v1",
+          "title": "CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D Chest CT Scans",
+          "published": "2026-11-23T18:57:26Z",
           "authors": [
-            "Liang-Yu Zou"
+            "Mohammed Baharoon",
+            "Sung Eun Kim",
+            "Mahmoud Hussain Alabbad",
+            "Lucas Bijnens",
+            "Ali Piracha",
+            "Reem Alwasiah",
+            "Talal Yahyan",
+            "Abdulrahman Alamoudi",
+            "Mashael Alshehri",
+            "Rayan Alsager",
+            "Hannah Hancock",
+            "Anna M. Hunkemöller",
+            "Peter Youssef",
+            "Mona A. Alhammad",
+            "Afnan Aljumayan",
+            "Brecht Van Berkel",
+            "Eric Bijnens",
+            "Saud Alhussain",
+            "Maarten Steyvers",
+            "Rolf Symons",
+            "Bryan Eelen",
+            "Ayed Alaklubi",
+            "Maha Buraykan Alshammari",
+            "Amirah Fahad Alshammeri",
+            "Tomas Gilvydis",
+            "Ibrahim AlTurki",
+            "Monerah Almohideb",
+            "Ali Alburkani",
+            "Shahad Alhomaiani",
+            "Fatima Jabali",
+            "Abdulrhman Aljouie",
+            "Daesung Kim",
+            "Junha Im",
+            "Michael Moritz",
+            "Hassan R. Alomaish",
+            "Pranav Rajpurkar"
           ],
-          "summary": "Let $\\mathcal H\\subseteq\\{-1,+1,\\star\\}^{\\mathcal X}$ be a partial concept class of finite VC dimension $d$. We construct a deterministic agnostic PAC learner that, for every $\\varepsilon,δ\\in(0,1)$, uses $O((d+\\log(1/δ))/\\varepsilon^2)$ i.i.d. examples from an arbitrary distribution $\\mathcal D$ over $\\mathcal X\\times\\{-1,+1\\}$ and returns a total concept $\\hat h:\\mathcal X\\to\\{-1,+1\\}$ satisfying $\\text{er}_{\\mathcal D}(\\hat h)\\leq \\min_{h\\in\\mathcal H}\\text{er}_{\\mathcal D}(h)+\\varepsilon$ wi"
+          "summary": "Radiology reports describe findings in text only, without visually marking them on the scan, so readers cannot directly see which abnormality each reported finding refers to. We introduce CTLink, a text-prompted 3D segmentation model that segments findings described in a chest CT report. CTLink was trained on 4123 noncontrast chest CT scans with 9547 segmented report findings, including ReXGroundingCTv2, a newly annotated dataset of 1134 scans and 1895 findings with every instance of each findin"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27924v1",
-          "title": "BioEmu2: Scalable Emulation of Biomolecular Dynamics",
-          "published": "2026-11-20T17:58:47Z",
+          "id": "http://arxiv.org/abs/2611.31216v1",
+          "title": "LeJEPA Features Are Not Isotropic, and Should Not Be",
+          "published": "2026-11-23T18:56:04Z",
           "authors": [
-            "Michael Gastegger",
-            "Adam E. Foster",
-            "José Jiménez-Luna",
-            "Tim Hempel",
-            "Sarah Lewis",
-            "Yu Xie",
-            "Lixin Sun",
-            "Iryna Zaporozhets",
-            "J. Thorben Frank",
-            "Yaoyi Chen",
-            "Michael Plainer",
-            "Ludwig Winkler",
-            "Pedro B. P. S. Reis",
-            "Sven H. Giese",
-            "Roberto Sordillo",
-            "Victor García Satorras",
-            "Eray Inanc",
-            "Kacper Kapuśniak",
-            "Soojung Yang",
-            "Rishwanth Raghu",
-            "Rachel Kim",
-            "Gabriel Dernbach",
-            "Deniz Gunceler",
-            "Hannes Schulz",
-            "Bonnie Kruft",
-            "Marwin Segler",
-            "Christopher M. Bishop",
-            "Cecilia Clementi",
-            "Ryota Tomioka",
-            "Frank Noé"
+            "Richeek Das",
+            "Pratik Chaudhari"
           ],
-          "summary": "Despite major advances in structure prediction, modelling the motions and interactions that drive biomolecular function at scale remains a central challenge. We introduce BioEmu2, a generative model for atomically resolved biomolecular structures combining static structure prediction, equilibrium sampling and time evolution, that samples orders of magnitude faster than molecular dynamics (MD). Trained on experimental and synthetic structures and extensive MD data, it supports multi-component sys"
+          "summary": "The SIGReg term in LeJEPA regularizes features to have an isotropic Gaussian distribution. Our first result is to show that this regularizer, in practice, cannot achieve its goal. We design a modified regularizer to enforce the objective better. This leads to slightly improved performance. For example, on ImageNet-100, our modified regularizer reaches the final accuracy of SIGReg in 1.3$\\times$ fewer epochs. Our second result argues that self-supervised encoders should not have isotropic Gaussia"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27919v1",
-          "title": "SUAF: Spectral Universal Advantage Features for Zero-Shot Policy Improvement",
-          "published": "2026-11-20T17:53:21Z",
+          "id": "http://arxiv.org/abs/2611.31215v1",
+          "title": "Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning",
+          "published": "2026-11-23T18:55:44Z",
           "authors": [
-            "Huaze Tang",
-            "Runqing Miao",
-            "Tianren Peng",
-            "Lam Nguyen",
-            "Chao Wang",
-            "Jairong Li",
-            "Wenbo Ding"
+            "Xiwei Liu",
+            "Yulong Li",
+            "Xuhui Li",
+            "Xinlin Zhuang",
+            "Zhixiang Lu",
+            "Haolin Yang",
+            "Jianxu Chen",
+            "Yifan Lu",
+            "Zhiran Zhang",
+            "Yutong Xie"
           ],
-          "summary": "Reward-independent representations enable reinforcement learning agents to reuse knowledge across tasks, but limited representation capacity raises three fundamental questions: what statistical dependence should these representations capture, which components of that dependence should be retained for policy improvement, and how does discarding the remaining components affect decision-making? We address these questions through canonical dependence analysis. For a reference policy, we construct an"
+          "summary": "Humans explore unfamiliar spaces with purpose, deciding where to look until they have gathered the evidence a spatial question requires. However, can vision-language models (VLMs), which reason increasingly well over curated images and videos, also seek in space when the evidence is not handed to them? We present ActSpace-Bench, a benchmark of 994 questions across 234 exploration episodes in 72 real-scanned indoor scenes, where a model starts from a single view, navigates real captured frames, a"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27915v1",
-          "title": "StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning",
-          "published": "2026-11-20T17:52:02Z",
+          "id": "http://arxiv.org/abs/2611.31212v1",
+          "title": "Flood forecasting using a physics-guided conditional denoising diffusion probabilistic model",
+          "published": "2026-11-23T18:55:29Z",
           "authors": [
-            "Chi Yan",
-            "Guoyang Zhao",
-            "Wentao Yuan",
-            "Yixiao Ge",
-            "Yanning Zhou",
-            "Dan Xu"
+            "Omar Sallam",
+            "David Coe",
+            "Jeremy Feinstein",
+            "Hugo Torres",
+            "Sofia Sahagun Covarrubias",
+            "Eugene Yan"
           ],
-          "summary": "Vision-language models (VLMs) exhibit strong semantic understanding but remain limited in their ability to reason about metric 3D space in the physical world. Existing VLMs typically infer 3D scene structure from one or more images without known camera calibration or cross-view geometric constraints. This makes metric 3D inference inherently ambiguous and leaves it unclear whether their spatial predictions are grounded in visual evidence or driven primarily by semantic priors. In contrast, calib"
+          "summary": "High-resolution flood forecasting with full two-dimensional shallow water equation (SWE) solvers remains computationally expensive, even on GPUs. We develop a conditional denoising diffusion probabilistic model (DDPM) that forecasts the evolution of 30 m water-depth fields over a four-day horizon for the Des Plaines River watershed, Illinois. The model is trained on SynxFlow SWE simulations of 113 historical storms observed across twelve Midwestern states (2003-2024), each under three antecedent"
         },
         {
-          "id": "http://arxiv.org/abs/2611.27913v1",
-          "title": "Star Panoptic Quality: Selectively Evaluating Split and Merged Instances",
-          "published": "2026-11-20T17:51:51Z",
+          "id": "http://arxiv.org/abs/2611.31211v1",
+          "title": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
+          "published": "2026-11-23T18:55:06Z",
           "authors": [
-            "Erik Großkopf",
-            "Paula Tamara Buzduga",
-            "Hendrik Möller",
-            "Florian Kofler"
+            "Konstantinos Dovelos"
           ],
-          "summary": "Detecting individual instances is crucial for many segmentation problems. However, expert instance annotations are often unavailable, so instances are approximated heuristically (e.g., as connected components of semantic maps), which can merge touching objects or split fragmented ones. Even when expert annotations exist, expert disagreement or structural delineation biases can yield split or merged reference instances, corresponding to over- or under-segmentation, respectively. Panoptic Quality "
+          "summary": "Physics simulation outputs increasingly come from solvers that no expert inspects, such as third-party packages in automated pipelines, programs written by large language models (LLMs), and learned surrogates. In earlier work on cardiac pulsed field ablation, we proposed that solvers return a certificate with their answers. The certificate consists of an admissible potential and an exactly charge-conserving current, and a small independent checker turns it into guaranteed error bounds against a "
         }
       ]
     }
