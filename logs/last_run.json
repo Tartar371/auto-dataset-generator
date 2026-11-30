@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "ok_collectors": [
     "coingecko",
     "fear_greed",
@@ -16,5 +16,5 @@
     "generic_webhook": false,
     "gumroad": false
   },
-  "output_dir": "datasets/2026-11-29"
+  "output_dir": "datasets/2026-11-30"
 }
