@@ -1,0 +1,1054 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T19:20:17Z",
+  "status": "partial",
+  "ok_collectors": [
+    "coingecko",
+    "fear_greed",
+    "fx",
+    "defillama",
+    "hackernews"
+  ],
+  "failed_collectors": [
+    {
+      "collector": "arxiv",
+      "error": "HTTP 429 for https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.LG+OR+cat:q-fin.TR&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending: Too Many Requests"
+    }
+  ],
+  "payloads": {
+    "coingecko": {
+      "source": "coingecko",
+      "fetched_at": "2026-12-15T19:19:10Z",
+      "count": 50,
+      "items": [
+        {
+          "id": "bitcoin",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "rank": 1,
+          "price_usd": 45432,
+          "market_cap_usd": 914287297407,
+          "volume_24h_usd": 40663703514,
+          "change_24h_pct": -2.73817,
+          "change_7d_pct": -3.4875,
+          "ath": 126080,
+          "atl": 67.81,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "ethereum",
+          "symbol": "ETH",
+          "name": "Ethereum",
+          "rank": 2,
+          "price_usd": 1406.39,
+          "market_cap_usd": 172023259893,
+          "volume_24h_usd": 11813670522,
+          "change_24h_pct": -2.7537,
+          "change_7d_pct": -1.8279,
+          "ath": 4946.05,
+          "atl": 0.432979,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "tether",
+          "symbol": "USDT",
+          "name": "Tether",
+          "rank": 3,
+          "price_usd": 0.999195,
+          "market_cap_usd": 171754813918,
+          "volume_24h_usd": 55204675108,
+          "change_24h_pct": -0.02165,
+          "change_7d_pct": -0.0232,
+          "ath": 1.32,
+          "atl": 0.572521,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "usd-coin",
+          "symbol": "USDC",
+          "name": "USDC",
+          "rank": 4,
+          "price_usd": 0.999595,
+          "market_cap_usd": 69230634501,
+          "volume_24h_usd": 14375360152,
+          "change_24h_pct": -0.0156,
+          "change_7d_pct": -0.0122,
+          "ath": 1.043,
+          "atl": 0.877647,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "binancecoin",
+          "symbol": "BNB",
+          "name": "BNB",
+          "rank": 5,
+          "price_usd": 436.62,
+          "market_cap_usd": 57414449847,
+          "volume_24h_usd": 793694707,
+          "change_24h_pct": -1.65828,
+          "change_7d_pct": -1.9791,
+          "ath": 1369.99,
+          "atl": 0.0398177,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "ripple",
+          "symbol": "XRP",
+          "name": "XRP",
+          "rank": 6,
+          "price_usd": 0.752761,
+          "market_cap_usd": 47978020304,
+          "volume_24h_usd": 1634505909,
+          "change_24h_pct": -1.9862,
+          "change_7d_pct": -5.5775,
+          "ath": 3.65,
+          "atl": 0.00268621,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "solana",
+          "symbol": "SOL",
+          "name": "Solana",
+          "rank": 7,
+          "price_usd": 55.96,
+          "market_cap_usd": 33320780756,
+          "volume_24h_usd": 3124070197,
+          "change_24h_pct": -1.86015,
+          "change_7d_pct": -7.223,
+          "ath": 293.31,
+          "atl": 0.500801,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "figure-heloc",
+          "symbol": "FIGR_HELOC",
+          "name": "Figure Heloc",
+          "rank": 8,
+          "price_usd": 1.005,
+          "market_cap_usd": 28276805037,
+          "volume_24h_usd": 353518074,
+          "change_24h_pct": -4.9654,
+          "change_7d_pct": -5.0725,
+          "ath": 1.076,
+          "atl": 0.155357,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "tron",
+          "symbol": "TRX",
+          "name": "TRON",
+          "rank": 9,
+          "price_usd": 0.279733,
+          "market_cap_usd": 26600032733,
+          "volume_24h_usd": 416305594,
+          "change_24h_pct": 0.54963,
+          "change_7d_pct": 4.5109,
+          "ath": 0.431288,
+          "atl": 0.00180434,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "hyperliquid",
+          "symbol": "HYPE",
+          "name": "Hyperliquid",
+          "rank": 10,
+          "price_usd": 64.55,
+          "market_cap_usd": 15314760605,
+          "volume_24h_usd": 1034909334,
+          "change_24h_pct": 3.82283,
+          "change_7d_pct": 8.2193,
+          "ath": 97.96,
+          "atl": 3.81,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "zcash",
+          "symbol": "ZEC",
+          "name": "Zcash",
+          "rank": 11,
+          "price_usd": 623.39,
+          "market_cap_usd": 10656911985,
+          "volume_24h_usd": 797226597,
+          "change_24h_pct": -9.11819,
+          "change_7d_pct": -16.853,
+          "ath": 3191.93,
+          "atl": 16.08,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "leo-token",
+          "symbol": "LEO",
+          "name": "LEO Token",
+          "rank": 12,
+          "price_usd": 9.51,
+          "market_cap_usd": 8751642450,
+          "volume_24h_usd": 762859,
+          "change_24h_pct": -0.60963,
+          "change_7d_pct": 5.711,
+          "ath": 10.61,
+          "atl": 0.799859,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "usds",
+          "symbol": "USDS",
+          "name": "USDS",
+          "rank": 13,
+          "price_usd": 1.0,
+          "market_cap_usd": 7427841032,
+          "volume_24h_usd": 350775028,
+          "change_24h_pct": 0.01259,
+          "change_7d_pct": 0.0028,
+          "ath": 1.057,
+          "atl": 0.948265,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "dogecoin",
+          "symbol": "DOGE",
+          "name": "Dogecoin",
+          "rank": 14,
+          "price_usd": 0.04520537,
+          "market_cap_usd": 7103215295,
+          "volume_24h_usd": 633664801,
+          "change_24h_pct": -3.92861,
+          "change_7d_pct": -7.4416,
+          "ath": 0.731578,
+          "atl": 8.69e-05,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "monero",
+          "symbol": "XMR",
+          "name": "Monero",
+          "rank": 15,
+          "price_usd": 355.64,
+          "market_cap_usd": 6695750202,
+          "volume_24h_usd": 61225898,
+          "change_24h_pct": -0.68325,
+          "change_7d_pct": 2.9477,
+          "ath": 797.73,
+          "atl": 0.216177,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "whitebit",
+          "symbol": "WBT",
+          "name": "WhiteBIT Coin",
+          "rank": 16,
+          "price_usd": 47.01,
+          "market_cap_usd": 5572403300,
+          "volume_24h_usd": 192330691,
+          "change_24h_pct": -2.71207,
+          "change_7d_pct": -3.7579,
+          "ath": 87.91,
+          "atl": 3.06,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "chainlink",
+          "symbol": "LINK",
+          "name": "Chainlink",
+          "rank": 17,
+          "price_usd": 7.09,
+          "market_cap_usd": 5434973098,
+          "volume_24h_usd": 223221276,
+          "change_24h_pct": -0.08248,
+          "change_7d_pct": -4.1568,
+          "ath": 52.7,
+          "atl": 0.148183,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "ethena-usde",
+          "symbol": "USDE",
+          "name": "Ethena USDe",
+          "rank": 18,
+          "price_usd": 0.999519,
+          "market_cap_usd": 4751090650,
+          "volume_24h_usd": 20459414,
+          "change_24h_pct": -0.00676,
+          "change_7d_pct": -0.0078,
+          "ath": 1.034,
+          "atl": 0.929486,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "cardano",
+          "symbol": "ADA",
+          "name": "Cardano",
+          "rank": 19,
+          "price_usd": 0.121216,
+          "market_cap_usd": 4557090281,
+          "volume_24h_usd": 235150224,
+          "change_24h_pct": 0.54322,
+          "change_7d_pct": -6.8096,
+          "ath": 3.09,
+          "atl": 0.01925275,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "stellar",
+          "symbol": "XLM",
+          "name": "Stellar",
+          "rank": 20,
+          "price_usd": 0.11861,
+          "market_cap_usd": 4223857254,
+          "volume_24h_usd": 81843978,
+          "change_24h_pct": -1.73751,
+          "change_7d_pct": -3.0923,
+          "ath": 0.875563,
+          "atl": 0.00047612,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "dai",
+          "symbol": "DAI",
+          "name": "Dai",
+          "rank": 21,
+          "price_usd": 1.0,
+          "market_cap_usd": 4199466831,
+          "volume_24h_usd": 30136059,
+          "change_24h_pct": 0.0286,
+          "change_7d_pct": 0.0258,
+          "ath": 1.22,
+          "atl": 0.88196,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "bitcoin-cash",
+          "symbol": "BCH",
+          "name": "Bitcoin Cash",
+          "rank": 22,
+          "price_usd": 180.74,
+          "market_cap_usd": 3637939178,
+          "volume_24h_usd": 84926625,
+          "change_24h_pct": -2.03583,
+          "change_7d_pct": -2.7934,
+          "ath": 3785.82,
+          "atl": 76.93,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "litecoin",
+          "symbol": "LTC",
+          "name": "Litecoin",
+          "rank": 23,
+          "price_usd": 39.61,
+          "market_cap_usd": 3088694339,
+          "volume_24h_usd": 279519736,
+          "change_24h_pct": -2.91702,
+          "change_7d_pct": 12.6896,
+          "ath": 410.26,
+          "atl": 1.15,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "near",
+          "symbol": "NEAR",
+          "name": "NEAR Protocol",
+          "rank": 24,
+          "price_usd": 2.33,
+          "market_cap_usd": 3061933874,
+          "volume_24h_usd": 593868896,
+          "change_24h_pct": -2.49663,
+          "change_7d_pct": -21.9324,
+          "ath": 20.44,
+          "atl": 0.526762,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "tether-gold",
+          "symbol": "XAUT",
+          "name": "Tether Gold",
+          "rank": 25,
+          "price_usd": 3698.06,
+          "market_cap_usd": 2992065409,
+          "volume_24h_usd": 199098479,
+          "change_24h_pct": 1.34305,
+          "change_7d_pct": -1.2808,
+          "ath": 5504.62,
+          "atl": 1447.84,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "canton-network",
+          "symbol": "CC",
+          "name": "Canton",
+          "rank": 26,
+          "price_usd": 0.073087,
+          "market_cap_usd": 2940254777,
+          "volume_24h_usd": 13158147,
+          "change_24h_pct": 3.58585,
+          "change_7d_pct": 9.5079,
+          "ath": 0.194152,
+          "atl": 0.059024,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "ripple-usd",
+          "symbol": "RLUSD",
+          "name": "Ripple USD",
+          "rank": 27,
+          "price_usd": 0.999791,
+          "market_cap_usd": 2908879145,
+          "volume_24h_usd": 474589719,
+          "change_24h_pct": 0.00846,
+          "change_7d_pct": -0.0177,
+          "ath": 1.073,
+          "atl": 0.962292,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "global-dollar",
+          "symbol": "USDG",
+          "name": "Global Dollar",
+          "rank": 28,
+          "price_usd": 0.999987,
+          "market_cap_usd": 2579171651,
+          "volume_24h_usd": 239718146,
+          "change_24h_pct": 0.00031,
+          "change_7d_pct": -0.008,
+          "ath": 1.65,
+          "atl": 0.907561,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "hashnote-usyc",
+          "symbol": "USYC",
+          "name": "Circle USYC",
+          "rank": 29,
+          "price_usd": 1.15,
+          "market_cap_usd": 2521025367,
+          "volume_24h_usd": 0.0,
+          "change_24h_pct": 0.0094,
+          "change_7d_pct": 0.0696,
+          "ath": 1.15,
+          "atl": 1.026,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "avalanche-2",
+          "symbol": "AVAX",
+          "name": "Avalanche",
+          "rank": 30,
+          "price_usd": 5.6,
+          "market_cap_usd": 2501441034,
+          "volume_24h_usd": 133858851,
+          "change_24h_pct": -1.53938,
+          "change_7d_pct": -2.1608,
+          "ath": 144.96,
+          "atl": 2.8,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "bitway",
+          "symbol": "BTW",
+          "name": "Bitway",
+          "rank": 31,
+          "price_usd": 3.47,
+          "market_cap_usd": 2489175917,
+          "volume_24h_usd": 10475671,
+          "change_24h_pct": -19.81464,
+          "change_7d_pct": 86.472,
+          "ath": 5.11,
+          "atl": 0.00911805,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "paypal-usd",
+          "symbol": "PYUSD",
+          "name": "PayPal USD",
+          "rank": 32,
+          "price_usd": 1.0,
+          "market_cap_usd": 2479502077,
+          "volume_24h_usd": 84887358,
+          "change_24h_pct": 0.0123,
+          "change_7d_pct": 0.0127,
+          "ath": 1.021,
+          "atl": 0.959426,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "ondo-us-dollar-yield",
+          "symbol": "USDY",
+          "name": "Ondo US Dollar Yield",
+          "rank": 33,
+          "price_usd": 1.16,
+          "market_cap_usd": 2370502496,
+          "volume_24h_usd": 3254876,
+          "change_24h_pct": -0.00738,
+          "change_7d_pct": -0.0666,
+          "ath": 1.26,
+          "atl": 0.934184,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "rank": 34,
+          "price_usd": 3.91,
+          "market_cap_usd": 2368395592,
+          "volume_24h_usd": 283707963,
+          "change_24h_pct": 0.04918,
+          "change_7d_pct": -0.0345,
+          "ath": 44.92,
+          "atl": 1.03,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "spiko-amundi-overnight-swap-fund-eur",
+          "symbol": "EURSAFO",
+          "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+          "rank": 35,
+          "price_usd": 1.098,
+          "market_cap_usd": 2332627707,
+          "volume_24h_usd": 0.0,
+          "change_24h_pct": 0.21343,
+          "change_7d_pct": -0.8362,
+          "ath": 1.18,
+          "atl": 1.093,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "sui",
+          "symbol": "SUI",
+          "name": "Sui",
+          "rank": 36,
+          "price_usd": 0.545835,
+          "market_cap_usd": 2269272343,
+          "volume_24h_usd": 216361443,
+          "change_24h_pct": -3.75031,
+          "change_7d_pct": -8.0399,
+          "ath": 5.35,
+          "atl": 0.364846,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "blackrock-usd-institutional-digital-liquidity-fund",
+          "symbol": "BUIDL",
+          "name": "BlackRock USD Institutional Digital Liquidity Fund",
+          "rank": 37,
+          "price_usd": 1.0,
+          "market_cap_usd": 2134262028,
+          "volume_24h_usd": 0.0,
+          "change_24h_pct": 0.0,
+          "change_7d_pct": 0.0,
+          "ath": 1.0,
+          "atl": 1.0,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "the-open-network",
+          "symbol": "GRAM",
+          "name": "Gram (prev. Toncoin)",
+          "rank": 38,
+          "price_usd": 0.720458,
+          "market_cap_usd": 2107582599,
+          "volume_24h_usd": 36214572,
+          "change_24h_pct": -5.25753,
+          "change_7d_pct": -6.417,
+          "ath": 8.25,
+          "atl": 0.519364,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "usd1-wlfi",
+          "symbol": "USD1",
+          "name": "USD1",
+          "rank": 39,
+          "price_usd": 0.998993,
+          "market_cap_usd": 2040328864,
+          "volume_24h_usd": 665239265,
+          "change_24h_pct": -0.0013,
+          "change_7d_pct": -0.0023,
+          "ath": 1.048,
+          "atl": 0.939377,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "hedera-hashgraph",
+          "symbol": "HBAR",
+          "name": "Hedera",
+          "rank": 40,
+          "price_usd": 0.04542027,
+          "market_cap_usd": 2014505485,
+          "volume_24h_usd": 44743492,
+          "change_24h_pct": -1.91425,
+          "change_7d_pct": -6.8158,
+          "ath": 0.569229,
+          "atl": 0.00986111,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "shiba-inu",
+          "symbol": "SHIB",
+          "name": "Shiba Inu",
+          "rank": 41,
+          "price_usd": 3.15e-06,
+          "market_cap_usd": 1857190544,
+          "volume_24h_usd": 40817436,
+          "change_24h_pct": -1.4113,
+          "change_7d_pct": -4.3389,
+          "ath": 8.616e-05,
+          "atl": 5.6366e-11,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "crypto-com-chain",
+          "symbol": "CRO",
+          "name": "Cronos",
+          "rank": 42,
+          "price_usd": 0.03395413,
+          "market_cap_usd": 1765475770,
+          "volume_24h_usd": 7617053,
+          "change_24h_pct": -7.8882,
+          "change_7d_pct": -2.8554,
+          "ath": 0.891544,
+          "atl": 0.0121196,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "united-stables",
+          "symbol": "U",
+          "name": "United Stables",
+          "rank": 43,
+          "price_usd": 0.99998,
+          "market_cap_usd": 1742701201,
+          "volume_24h_usd": 254908088,
+          "change_24h_pct": 0.00403,
+          "change_7d_pct": 0.0383,
+          "ath": 1.008,
+          "atl": 0.968158,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "bittensor",
+          "symbol": "TAO",
+          "name": "Bittensor",
+          "rank": 44,
+          "price_usd": 146.25,
+          "market_cap_usd": 1714973629,
+          "volume_24h_usd": 136786714,
+          "change_24h_pct": -2.69067,
+          "change_7d_pct": -4.5947,
+          "ath": 757.6,
+          "atl": 30.83,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "okb",
+          "symbol": "OKB",
+          "name": "OKB",
+          "rank": 45,
+          "price_usd": 80.79,
+          "market_cap_usd": 1696777801,
+          "volume_24h_usd": 21265772,
+          "change_24h_pct": -1.96491,
+          "change_7d_pct": 2.4863,
+          "ath": 228.74,
+          "atl": 0.580608,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "quant-network",
+          "symbol": "QNT",
+          "name": "Quant",
+          "rank": 46,
+          "price_usd": 115.31,
+          "market_cap_usd": 1677420197,
+          "volume_24h_usd": 55692524,
+          "change_24h_pct": 0.9991,
+          "change_7d_pct": -4.0475,
+          "ath": 427.42,
+          "atl": 0.215773,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "pax-gold",
+          "symbol": "PAXG",
+          "name": "PAX Gold",
+          "rank": 47,
+          "price_usd": 3695.5,
+          "market_cap_usd": 1616174368,
+          "volume_24h_usd": 115756624,
+          "change_24h_pct": 1.3568,
+          "change_7d_pct": -1.313,
+          "ath": 5619.09,
+          "atl": 1399.64,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "open-usd",
+          "symbol": "OUSD",
+          "name": "Open USD",
+          "rank": 48,
+          "price_usd": 0.999415,
+          "market_cap_usd": 1502641248,
+          "volume_24h_usd": 3731151,
+          "change_24h_pct": 0.02896,
+          "change_7d_pct": -0.0925,
+          "ath": 1.046,
+          "atl": 0.978901,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "falcon-finance",
+          "symbol": "USDF",
+          "name": "Falcon USD",
+          "rank": 49,
+          "price_usd": 0.995258,
+          "market_cap_usd": 1500115507,
+          "volume_24h_usd": 974760,
+          "change_24h_pct": -0.05057,
+          "change_7d_pct": -0.0415,
+          "ath": 1.075,
+          "atl": 0.943422,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        },
+        {
+          "id": "pepe",
+          "symbol": "PEPE",
+          "name": "Pepe",
+          "rank": 50,
+          "price_usd": 3.48e-06,
+          "market_cap_usd": 1465897026,
+          "volume_24h_usd": 278386982,
+          "change_24h_pct": -2.75118,
+          "change_7d_pct": -6.6589,
+          "ath": 2.803e-05,
+          "atl": 5.5142e-08,
+          "last_updated": "2026-12-15T19:17:52.000Z"
+        }
+      ]
+    },
+    "fear_greed": {
+      "source": "alternative_me_fng",
+      "fetched_at": "2026-12-15T19:19:10Z",
+      "count": 7,
+      "items": [
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "timestamp": "1797292800"
+        },
+        {
+          "value": 6,
+          "classification": "Extreme Fear",
+          "timestamp": "1797206400"
+        },
+        {
+          "value": 7,
+          "classification": "Extreme Fear",
+          "timestamp": "1797120000"
+        },
+        {
+          "value": 7,
+          "classification": "Extreme Fear",
+          "timestamp": "1797033600"
+        },
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "timestamp": "1796947200"
+        },
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "timestamp": "1796860800"
+        },
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "timestamp": "1796774400"
+        }
+      ]
+    },
+    "fx": {
+      "source": "frankfurter_ecb",
+      "fetched_at": "2026-12-15T19:19:11Z",
+      "base": "USD",
+      "date": "2026-12-15",
+      "rates": {
+        "CHF": 0.86844,
+        "EUR": 0.93171,
+        "GBP": 0.7797,
+        "ILS": 3.3565,
+        "JPY": 162.04
+      }
+    },
+    "defillama": {
+      "source": "defillama_chains",
+      "fetched_at": "2026-12-15T19:19:11Z",
+      "count": 25,
+      "items": [
+        {
+          "name": "Ethereum",
+          "tvl_usd": 30913762296.39838,
+          "token_symbol": "ETH",
+          "gecko_id": "ethereum"
+        },
+        {
+          "name": "Solana",
+          "tvl_usd": 3937311504.1804056,
+          "token_symbol": "SOL",
+          "gecko_id": "solana"
+        },
+        {
+          "name": "Tron",
+          "tvl_usd": 3889152739.359527,
+          "token_symbol": "TRX",
+          "gecko_id": "tron"
+        },
+        {
+          "name": "Base",
+          "tvl_usd": 3735838616.2604885,
+          "token_symbol": null,
+          "gecko_id": null
+        },
+        {
+          "name": "BSC",
+          "tvl_usd": 3558589886.2420864,
+          "token_symbol": "BNB",
+          "gecko_id": "binancecoin"
+        },
+        {
+          "name": "Hyperliquid L1",
+          "tvl_usd": 2224213832.221871,
+          "token_symbol": "HYPE",
+          "gecko_id": "hyperliquid"
+        },
+        {
+          "name": "Arbitrum",
+          "tvl_usd": 1039450476.4473749,
+          "token_symbol": "ARB",
+          "gecko_id": "arbitrum"
+        },
+        {
+          "name": "Robinhood Chain",
+          "tvl_usd": 943315723.7176642,
+          "token_symbol": null,
+          "gecko_id": null
+        },
+        {
+          "name": "Ink",
+          "tvl_usd": 704444782.9779272,
+          "token_symbol": null,
+          "gecko_id": null
+        },
+        {
+          "name": "Monad",
+          "tvl_usd": 638194018.4335271,
+          "token_symbol": "MON",
+          "gecko_id": "monad"
+        },
+        {
+          "name": "Polygon",
+          "tvl_usd": 591863570.7592714,
+          "token_symbol": "POL",
+          "gecko_id": "polygon-ecosystem-token"
+        },
+        {
+          "name": "Arc",
+          "tvl_usd": 558839945.6665711,
+          "token_symbol": null,
+          "gecko_id": null
+        },
+        {
+          "name": "Bitcoin",
+          "tvl_usd": 537046172.7315096,
+          "token_symbol": "BTC",
+          "gecko_id": "bitcoin"
+        },
+        {
+          "name": "Anubis",
+          "tvl_usd": 437247123.032366,
+          "token_symbol": null,
+          "gecko_id": null
+        },
+        {
+          "name": "Avalanche",
+          "tvl_usd": 392591108.9642512,
+          "token_symbol": "AVAX",
+          "gecko_id": "avalanche-2"
+        },
+        {
+          "name": "OP Mainnet",
+          "tvl_usd": 355650609.6064794,
+          "token_symbol": "OP",
+          "gecko_id": "optimism"
+        },
+        {
+          "name": "Plasma",
+          "tvl_usd": 343198262.4428241,
+          "token_symbol": "XPL",
+          "gecko_id": "plasma"
+        },
+        {
+          "name": "X Layer",
+          "tvl_usd": 331510811.86098,
+          "token_symbol": "OKB",
+          "gecko_id": "okb"
+        },
+        {
+          "name": "Sui",
+          "tvl_usd": 330290461.82333285,
+          "token_symbol": "SUI",
+          "gecko_id": "sui"
+        },
+        {
+          "name": "Stable",
+          "tvl_usd": 314712310.1241549,
+          "token_symbol": "STABLE",
+          "gecko_id": "stable-2"
+        },
+        {
+          "name": "Stellar",
+          "tvl_usd": 184216581.17670754,
+          "token_symbol": "XLM",
+          "gecko_id": "stellar"
+        },
+        {
+          "name": "Pharos",
+          "tvl_usd": 155390796.54347402,
+          "token_symbol": "PROS",
+          "gecko_id": "pharos-network"
+        },
+        {
+          "name": "Provenance",
+          "tvl_usd": 137150565.89759815,
+          "token_symbol": "HASH",
+          "gecko_id": "hash-2"
+        },
+        {
+          "name": "Near",
+          "tvl_usd": 108563478.42468697,
+          "token_symbol": "NEAR",
+          "gecko_id": "near"
+        },
+        {
+          "name": "Flare",
+          "tvl_usd": 94136124.12979762,
+          "token_symbol": "FLR",
+          "gecko_id": "flare-networks"
+        }
+      ]
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "fetched_at": "2026-12-15T19:19:13Z",
+      "count": 12,
+      "items": [
+        {
+          "id": 50906571,
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://github.com/lostfnm/hotd0g",
+          "score": 937,
+          "by": "edent",
+          "descendants": 451,
+          "time": 1797350612
+        },
+        {
+          "id": 50907779,
+          "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+          "url": "https://github.com/rfgplk/fibmalloc",
+          "score": 65,
+          "by": "rfgplk",
+          "descendants": 18,
+          "time": 1797355583
+        },
+        {
+          "id": 50906767,
+          "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+          "url": "https://jo3-l.dev/posts/chonky-sdk/",
+          "score": 82,
+          "by": "jo3_l",
+          "descendants": 25,
+          "time": 1797351564
+        },
+        {
+          "id": 50906074,
+          "title": "Ask HN: How do I stop getting dumber",
+          "url": null,
+          "score": 311,
+          "by": "akapadia4",
+          "descendants": 254,
+          "time": 1797348374
+        },
+        {
+          "id": 50905666,
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era",
+          "score": 145,
+          "by": "technics256",
+          "descendants": 24,
+          "time": 1797346427
+        },
+        {
+          "id": 50906148,
+          "title": "ZRuby: A Ruby Implementation in Zig",
+          "url": "https://github.com/tenderlove/zruby",
+          "score": 100,
+          "by": "ksec",
+          "descendants": 14,
+          "time": 1797348665
+        },
+        {
+          "id": 50872035,
+          "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+          "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+          "score": 91,
+          "by": "bookofjoe",
+          "descendants": 71,
+          "time": 1797126801
+        },
+        {
+          "id": 50903585,
+          "title": "Principles of Loop Engineering",
+          "url": "https://jonathannen.com/principles-of-loop-engineering/",
+          "score": 433,
+          "by": "goatley",
+          "descendants": 285,
+          "time": 1797334541
+        },
+        {
+          "id": 50870561,
+          "title": "SoundSource 6.3 and New macOS Permissions",
+          "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+          "score": 27,
+          "by": "leonaves",
+          "descendants": 15,
+          "time": 1797115076
+        },
+        {
+          "id": 50905672,
+          "title": "This Weight Does Not Spark Joy",
+          "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+          "score": 74,
+          "by": "hasheddan",
+          "descendants": 8,
+          "time": 1797346442
+        },
+        {
+          "id": 50906969,
+          "title": "Sprites 2",
+          "url": "https://docs.fly.io/sprites/sprites-2/overview",
+          "score": 50,
+          "by": "tosh",
+          "descendants": 23,
+          "time": 1797352373
+        },
+        {
+          "id": 50907564,
+          "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+          "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+          "score": 20,
+          "by": "unknownhad",
+          "descendants": 11,
+          "time": 1797354708
+        }
+      ]
+    }
+  }
+}
