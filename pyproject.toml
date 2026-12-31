@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-dataset-snapshot-client"
+version = "0.1.0"
+description = "Dependency-free client and validator for the Auto Dataset Generator's dated market and technology snapshots"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["dataset", "market-data", "research", "snapshot", "validation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis"
+]
+
+[project.urls]
+Repository = "https://github.com/Tartar371/auto-dataset-generator"
+Issues = "https://github.com/Tartar371/auto-dataset-generator/issues"
+
+[project.scripts]
+market-snapshot = "market_snapshot.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
