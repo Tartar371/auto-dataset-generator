@@ -73,3 +73,45 @@ Then click **Generate access token**. Create one digital product (any price). Ad
 ## Attribution
 
 Redistribute with credit to CoinGecko, Alternative.me, the ECB (via Frankfurter), DefiLlama, Hacker News, and arXiv. Respect each API's rate limits and terms.
+
+## Programmatic client (proposed v0.1.0)
+
+Rather than scraping the Pages report or reading raw JSON by hand, install the
+read-only client from a local checkout. It requires Python 3.11+ and has no
+runtime dependencies or API keys.
+
+    python -m pip install .
+    market-snapshot summary
+    market-snapshot --day 2026-12-31 source fx
+    market-snapshot --require-complete --max-age-hours 48 csv coingecko > markets.csv
+    market-snapshot --file datasets/2026-12-31/bundle.json validate
+
+Python example:
+
+    from market_snapshot import Client, load_snapshot
+
+    client = Client(timeout=15)
+    snapshot = client.latest(require_complete=True)
+    fx = snapshot.source("fx")["rates"]
+    coins = snapshot.records("coingecko")
+    print(snapshot.day, fx, coins[0]["symbol"])
+
+    # Offline, does not attempt a network call.
+    local = load_snapshot("datasets/2026-12-31/bundle.json")
+    print(local.status, local.failed_collectors)
+
+Each network call downloads one existing artifact from this repository, not
+the six upstream APIs. A partial run exposes missing collectors and throws
+when the caller explicitly requires complete data. JSON schema, source status,
+record counts and timestamps are validated, and invalid or missing data
+raises SnapshotError. The CLI writes diagnostics to stderr and returns a
+nonzero status on failure. Its CSV export prefixes formula-like untrusted
+strings to prevent spreadsheet formula execution.
+
+Data is **not** bundled into the client package. Upstream API licenses and
+terms still apply; the MIT license covers the code, not all collected data.
+Verify data freshness before making any decisions. No trading orders or
+financial actions are performed by the client.
+
+The package is currently a local-install proposal, not published on PyPI.
+For contributing, see [CONTRIBUTING.md](CONTRIBUTING.md).
